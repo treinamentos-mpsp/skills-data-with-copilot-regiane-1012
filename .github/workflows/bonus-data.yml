@@ -20,6 +20,9 @@ jobs:
         with:
           python-version: "3.x"
 
+      - name: Install dependencies
+        run: pip install -r lab/requirements.txt
+
       - name: Run all checks
         run: python lab/check.py --module all
 
