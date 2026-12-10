@@ -21,7 +21,7 @@ jobs:
           python-version: "3.x"
 
       - name: Run all checks
-        run: python check.py --module all
+        run: python lab/check.py --module all
 
       - name: Run bonus data pipeline
         run: python -m lab.bonus_module.pipeline
